@@ -1,0 +1,5 @@
+# Writing all output to: D:\Proteus Projeler\jeton2\jeton2.log
+set pad_wire_necking on
+bus diagonal
+fanout 5
+route 50
